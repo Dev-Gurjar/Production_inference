@@ -1,0 +1,52 @@
+{
+  "title": "Batching Overview",
+  "panels": [
+    {
+      "type": "graph",
+      "title": "Batch Size Over Time",
+      "targets": [
+        {
+          "expr": "batch_size{lane=\"latency\"}",
+          "legendFormat": "latency"
+        },
+        {
+          "expr": "batch_size{lane=\"throughput\"}",
+          "legendFormat": "throughput"
+        }
+      ],
+      "yaxes": [{"format": "short"}, {"format": "short"}]
+    },
+    {
+      "type": "graph",
+      "title": "Queue Length Per Lane",
+      "targets": [
+        {
+          "expr": "queue_length{lane=\"latency\"}",
+          "legendFormat": "latency"
+        },
+        {
+          "expr": "queue_length{lane=\"throughput\"}",
+          "legendFormat": "throughput"
+        }
+      ],
+      "yaxes": [{"format": "short"}, {"format": "short"}]
+    },
+    {
+      "type": "heatmap",
+      "title": "Batch Latency Histogram (ms)",
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.50, sum(rate(batch_latency_seconds_bucket[5m])) by (le, lane)) * 1000",
+          "legendFormat": "p50 {{lane}}"
+        },
+        {
+          "expr": "histogram_quantile(0.95, sum(rate(batch_latency_seconds_bucket[5m])) by (le, lane)) * 1000",
+          "legendFormat": "p95 {{lane}}"
+        }
+      ],
+      "yaxes": [{"format": "ms"}, {"format": "ms"}]
+    }
+  ],
+  "time": {"from": "now-1h", "to": "now"},
+  "refresh": "10s"
+}

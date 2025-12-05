@@ -1,0 +1,2 @@
+request_id,tenant,user,model_version,inputs,outputs,ts
+1795235a-5925-4798-9e0d-3eba3faab4c1,tenantA,dev,v1,what are roaming rates,"{'label': 0, 'score': 0.5507221221923828}",1764959619

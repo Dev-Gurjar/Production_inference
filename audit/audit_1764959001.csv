@@ -1,0 +1,2 @@
+request_id,tenant,user,model_version,inputs,outputs,ts
+f26f3111-d9d2-4a79-9d97-3621529d14e7,tenantA,dev,v1,billing question,"{'label': 0, 'score': 0.9900280833244324}",1764959001

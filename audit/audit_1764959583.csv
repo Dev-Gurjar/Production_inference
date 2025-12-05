@@ -1,0 +1,2 @@
+request_id,tenant,user,model_version,inputs,outputs,ts
+f67dee73-ff95-492c-bd87-73e902ddd19d,tenantA,dev,v1,my internet is down,"{'label': 0, 'score': 0.9997546076774597}",1764959583

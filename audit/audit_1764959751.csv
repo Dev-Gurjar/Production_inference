@@ -1,0 +1,2 @@
+request_id,tenant,user,model_version,inputs,outputs,ts
+ee57a9f4-0b1c-4fea-90f0-581d1024f8cb,public,dev,v1,test intent,"{'label': 0, 'score': 0.9819819331169128}",1764959751

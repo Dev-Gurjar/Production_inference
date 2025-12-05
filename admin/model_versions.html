@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Model Versions</title>
+  <style>
+    body { font-family: sans-serif; margin: 2em; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #ccc; padding: 0.5em; }
+    th { background: #eee; }
+    .btn { padding: 0.3em 1em; margin: 0.2em; }
+  </style>
+</head>
+<body>
+  <h1>Model Versions</h1>
+  <table>
+    <thead>
+      <tr><th>Version</th><th>Loaded</th><th>Actions</th></tr>
+    </thead>
+    <tbody id="versions">
+      <tr><td>1.0</td><td>Yes</td><td><button class="btn">Reload</button></td></tr>
+      <tr><td>1.1</td><td>No</td><td><button class="btn">Reload</button></td></tr>
+    </tbody>
+  </table>
+  <button class="btn">Upload New Version</button>
+  <hr>
+  <h2>Version Timeline</h2>
+  <div id="timeline">[timeline chart here]</div>
+</body>
+</html>

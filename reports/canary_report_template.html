@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Canary Report</title>
+  <style>
+    body { font-family: sans-serif; margin: 2em; }
+    h1 { margin-bottom: 1em; }
+    .pass { color: green; }
+    .fail { color: red; }
+  </style>
+</head>
+<body>
+  <h1>Canary Analysis Report</h1>
+  <div id="result"></div>
+  <script>
+    fetch('canary_report.json').then(r => r.json()).then(data => {
+      document.getElementById('result').innerHTML = `<pre>${JSON.stringify(data,null,2)}</pre>` + `<span class='${data.pass ? "pass" : "fail"}'>${data.pass ? "PASS" : "FAIL"}</span>`;
+    });
+  </script>
+</body>
+</html>
