@@ -1,0 +1,87 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.pickle
+
+# C extensions
+*.so
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_save
+
+# PyInstaller
+*.spec
+dist/
+build/
+
+# Setup / packaging
+*.egg
+*.egg-info/
+.eggs/
+MANIFEST
+
+# Logs & temp files
+*.log
+*.tmp
+*.temp
+*.out
+
+# Cache directories
+.cache/
+pytest_cache/
+mypy_cache/
+coverage.xml
+htmlcov/
+.coverage
+*.cover
+*.coverage
+*.py,cover
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment / secrets
+*.env
+.env.*
+*.ini
+*.cfg
+*.toml
+secrets.json
+
+# Database / data
+*.db
+*.sqlite3
+*.sqlite
+data/
+datasets/
+
+# Machine Learning / Models (optional)
+models/
+checkpoints/
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# FastAPI / Flask specific (optional)
+*.pid
+
+# OS-specific
+.DS_Store
+Thumbs.db
